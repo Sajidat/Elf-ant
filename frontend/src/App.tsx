@@ -1,10 +1,9 @@
-﻿import {
+import {
   BookOpen,
   Calculator,
   Gamepad2,
   Heart,
   LockKeyhole,
-  Star,
   Trophy,
   Users,
   Sparkles,
